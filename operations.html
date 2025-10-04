@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-yellow-100">
+       <div class="bg-red-300 h-10 p-2" >
+        <label>Num1</label> 
+        <input class="bg-green-200"type="number" id="num1">
+
+        <label>Num2</label> 
+        <input class="bg-green-200"type="number" id="num2">
+
+        <label>Result</label> 
+        <input class="bg-green-200"type="number" id="result" readonly>
+
+        <label>+</label> 
+        <input class="bg-green-200"type="radio" onclick="document.getElementById('result').value  = Number(document.getElementById('num1').value) + Number(document.getElementById('num2').value)">
+
+        <label>-</label> 
+        <input class="bg-green-200"type="radio" onclick="document.getElementById('result').value  = Number(document.getElementById('num1').value) - Number(document.getElementById('num2').value)">
+        
+        <label>*</label> 
+        <input class="bg-green-200"type="radio" onclick="document.getElementById('result').value  = Number(document.getElementById('num1').value) * Number(document.getElementById('num2').value)">
+        
+        <label>/</label> 
+        <input class="bg-green-200"type="radio" onclick="document.getElementById('result').value  = Number(document.getElementById('num1').value) / Number(document.getElementById('num2').value)">
+        
+        
+        </div>
+
+        
+
+
+    </body>
+</html>
+

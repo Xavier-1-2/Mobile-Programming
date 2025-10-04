@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<html>
+    <head><script src="https://cdn.tailwindcss.com"></script></head>
+    <body class="bg-yellow-100">
+        <div class="bg-red-300 h-10 p-2" >
+        <label>Length</label> 
+        <input class="bg-green-200"type="number" id="length">
+
+        <label>Width</label> 
+        <input class="bg-green-200"type="number" id="width">
+
+        <label>Result</label> 
+        <input class="bg-green-200"type="number" id="result" readonly>
+
+        <label>Area</label> 
+        <input class="bg-green-200"type="checkbox" onclick="document.getElementById('result').value  = Number(document.getElementById('length').value) * Number(document.getElementById('width').value)">
+
+        </div>
+    </body>
+</html>
+
